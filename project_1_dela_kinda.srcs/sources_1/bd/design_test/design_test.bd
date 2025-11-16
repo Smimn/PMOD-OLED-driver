@@ -1,0 +1,705 @@
+{
+  "design": {
+    "design_info": {
+      "boundary_crc": "0x7C3D0E7B843DBA8E",
+      "device": "xc7s50csga324-1",
+      "gen_directory": "../../../../project_1_dela_kinda.gen/sources_1/bd/design_test",
+      "name": "design_test",
+      "rev_ctrl_bd_flag": "RevCtrlBdOff",
+      "synth_flow_mode": "Hierarchical",
+      "tool_version": "2024.2",
+      "validated": "true"
+    },
+    "design_tree": {
+      "top_0": "",
+      "debounce_0": "",
+      "debounce_1": "",
+      "debounce_2": "",
+      "debounce_3": "",
+      "spi_0": "",
+      "oled_new_0": "",
+      "Color_control_0": ""
+    },
+    "ports": {
+      "BTN0": {
+        "direction": "I"
+      },
+      "BTN1": {
+        "direction": "I"
+      },
+      "BTN2": {
+        "direction": "I"
+      },
+      "BTN3": {
+        "direction": "I"
+      },
+      "CLK_12MHz": {
+        "type": "clk",
+        "direction": "I",
+        "parameters": {
+          "CLK_DOMAIN": {
+            "value": "design_test_CLK_12MHz",
+            "value_src": "default"
+          },
+          "FREQ_HZ": {
+            "value": "12000000"
+          },
+          "FREQ_TOLERANCE_HZ": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "INSERT_VIP": {
+            "value": "0",
+            "value_src": "default"
+          },
+          "PHASE": {
+            "value": "0.0",
+            "value_src": "default"
+          }
+        }
+      },
+      "LED5": {
+        "direction": "O"
+      },
+      "SCLK": {
+        "direction": "O"
+      },
+      "MOSI": {
+        "direction": "O"
+      },
+      "CS": {
+        "direction": "O"
+      },
+      "DC": {
+        "direction": "O"
+      },
+      "RES": {
+        "direction": "O"
+      },
+      "VCCEN": {
+        "direction": "O"
+      },
+      "PMODEN": {
+        "direction": "O"
+      },
+      "GREEN_0": {
+        "direction": "O"
+      },
+      "BLUE_1": {
+        "direction": "O"
+      },
+      "GREEN_1": {
+        "direction": "O"
+      },
+      "LED2": {
+        "direction": "O"
+      },
+      "LED3": {
+        "direction": "O"
+      },
+      "LED4": {
+        "direction": "O"
+      }
+    },
+    "components": {
+      "top_0": {
+        "vlnv": "xilinx.com:module_ref:top:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_top_0_0",
+        "xci_path": "ip\\design_test_top_0_0\\design_test_top_0_0.xci",
+        "inst_hier_path": "top_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "top",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "iw_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "iw_btn0": {
+            "direction": "I"
+          },
+          "iw_btn1": {
+            "direction": "I"
+          },
+          "iw_btn2": {
+            "direction": "I"
+          },
+          "iw_btn3": {
+            "direction": "I"
+          },
+          "ow_led2": {
+            "direction": "O"
+          },
+          "ow_led3": {
+            "direction": "O"
+          },
+          "ow_led4": {
+            "direction": "O"
+          },
+          "ow_led5": {
+            "direction": "O"
+          }
+        }
+      },
+      "debounce_0": {
+        "vlnv": "xilinx.com:module_ref:debounce:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_debounce_0_4",
+        "xci_path": "ip\\design_test_debounce_0_4\\design_test_debounce_0_4.xci",
+        "inst_hier_path": "debounce_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debounce",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "iw_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "iw_button": {
+            "direction": "I"
+          },
+          "ow_pressed": {
+            "direction": "O"
+          }
+        }
+      },
+      "debounce_1": {
+        "vlnv": "xilinx.com:module_ref:debounce:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_debounce_0_5",
+        "xci_path": "ip\\design_test_debounce_0_5\\design_test_debounce_0_5.xci",
+        "inst_hier_path": "debounce_1",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debounce",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "iw_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "iw_button": {
+            "direction": "I"
+          },
+          "ow_pressed": {
+            "direction": "O"
+          }
+        }
+      },
+      "debounce_2": {
+        "vlnv": "xilinx.com:module_ref:debounce:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_debounce_0_6",
+        "xci_path": "ip\\design_test_debounce_0_6\\design_test_debounce_0_6.xci",
+        "inst_hier_path": "debounce_2",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debounce",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "iw_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "iw_button": {
+            "direction": "I"
+          },
+          "ow_pressed": {
+            "direction": "O"
+          }
+        }
+      },
+      "debounce_3": {
+        "vlnv": "xilinx.com:module_ref:debounce:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_debounce_0_7",
+        "xci_path": "ip\\design_test_debounce_0_7\\design_test_debounce_0_7.xci",
+        "inst_hier_path": "debounce_3",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "debounce",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "iw_clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "iw_button": {
+            "direction": "I"
+          },
+          "ow_pressed": {
+            "direction": "O"
+          }
+        }
+      },
+      "spi_0": {
+        "vlnv": "xilinx.com:module_ref:spi:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_spi_0_0",
+        "xci_path": "ip\\design_test_spi_0_0\\design_test_spi_0_0.xci",
+        "inst_hier_path": "spi_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "spi",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "start": {
+            "direction": "I"
+          },
+          "data_in": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "busy": {
+            "direction": "O"
+          },
+          "mosi": {
+            "direction": "O"
+          },
+          "sck": {
+            "direction": "O"
+          }
+        }
+      },
+      "oled_new_0": {
+        "vlnv": "xilinx.com:module_ref:oled_new:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_oled_new_0_0",
+        "xci_path": "ip\\design_test_oled_new_0_0\\design_test_oled_new_0_0.xci",
+        "inst_hier_path": "oled_new_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "oled_new",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "reset",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "reset": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "R": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "G": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "B": {
+            "direction": "I",
+            "left": "7",
+            "right": "0"
+          },
+          "next_color": {
+            "direction": "I"
+          },
+          "dled_dc": {
+            "direction": "O"
+          },
+          "dled_res": {
+            "direction": "O"
+          },
+          "dled_vccen": {
+            "direction": "O"
+          },
+          "dled_pmoden": {
+            "direction": "O"
+          },
+          "dled_cs": {
+            "direction": "O"
+          },
+          "spi_busy": {
+            "direction": "I"
+          },
+          "data_out": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "start_out": {
+            "direction": "O"
+          },
+          "state0": {
+            "direction": "O"
+          },
+          "state1": {
+            "direction": "O"
+          },
+          "state2": {
+            "direction": "O"
+          },
+          "state9": {
+            "direction": "O"
+          },
+          "state4": {
+            "direction": "O"
+          },
+          "state5": {
+            "direction": "O"
+          },
+          "state6": {
+            "direction": "O"
+          },
+          "state7": {
+            "direction": "O"
+          },
+          "state8": {
+            "direction": "O"
+          }
+        }
+      },
+      "Color_control_0": {
+        "vlnv": "xilinx.com:module_ref:Color_control:1.0",
+        "ip_revision": "1",
+        "xci_name": "design_test_Color_control_0_0",
+        "xci_path": "ip\\design_test_Color_control_0_0\\design_test_Color_control_0_0.xci",
+        "inst_hier_path": "Color_control_0",
+        "reference_info": {
+          "ref_type": "hdl",
+          "ref_name": "Color_control",
+          "boundary_crc": "0x0"
+        },
+        "ports": {
+          "clk": {
+            "type": "clk",
+            "direction": "I",
+            "parameters": {
+              "ASSOCIATED_RESET": {
+                "value": "rst",
+                "value_src": "constant"
+              },
+              "FREQ_HZ": {
+                "value": "12000000",
+                "value_src": "user_prop"
+              },
+              "CLK_DOMAIN": {
+                "value": "design_test_CLK_12MHz",
+                "value_src": "default_prop"
+              }
+            }
+          },
+          "rst": {
+            "type": "rst",
+            "direction": "I"
+          },
+          "ctrl": {
+            "direction": "I"
+          },
+          "R": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "G": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "B": {
+            "direction": "O",
+            "left": "7",
+            "right": "0"
+          },
+          "next_color": {
+            "direction": "O"
+          }
+        }
+      }
+    },
+    "nets": {
+      "BTN0_1": {
+        "ports": [
+          "BTN0",
+          "debounce_0/iw_button"
+        ]
+      },
+      "BTN1_1": {
+        "ports": [
+          "BTN1",
+          "debounce_1/iw_button"
+        ]
+      },
+      "BTN2_1": {
+        "ports": [
+          "BTN2",
+          "debounce_2/iw_button"
+        ]
+      },
+      "BTN3_1": {
+        "ports": [
+          "BTN3",
+          "debounce_3/iw_button"
+        ]
+      },
+      "Color_control_0_B": {
+        "ports": [
+          "Color_control_0/B",
+          "oled_new_0/B"
+        ]
+      },
+      "Color_control_0_G": {
+        "ports": [
+          "Color_control_0/G",
+          "oled_new_0/G"
+        ]
+      },
+      "Color_control_0_R": {
+        "ports": [
+          "Color_control_0/R",
+          "oled_new_0/R"
+        ]
+      },
+      "Color_control_0_next_color": {
+        "ports": [
+          "Color_control_0/next_color",
+          "LED4",
+          "oled_new_0/next_color"
+        ]
+      },
+      "Net": {
+        "ports": [
+          "CLK_12MHz",
+          "debounce_3/iw_clk",
+          "debounce_0/iw_clk",
+          "debounce_2/iw_clk",
+          "debounce_1/iw_clk",
+          "top_0/iw_clk",
+          "Color_control_0/clk",
+          "spi_0/clk",
+          "oled_new_0/clk"
+        ]
+      },
+      "debounce_0_ow_pressed": {
+        "ports": [
+          "debounce_0/ow_pressed",
+          "top_0/iw_btn0"
+        ]
+      },
+      "debounce_1_ow_pressed": {
+        "ports": [
+          "debounce_1/ow_pressed",
+          "top_0/iw_btn1"
+        ]
+      },
+      "debounce_2_ow_pressed": {
+        "ports": [
+          "debounce_2/ow_pressed",
+          "top_0/iw_btn2"
+        ]
+      },
+      "debounce_3_ow_pressed": {
+        "ports": [
+          "debounce_3/ow_pressed",
+          "top_0/iw_btn3"
+        ]
+      },
+      "oled_0_sck": {
+        "ports": [
+          "spi_0/sck",
+          "SCLK"
+        ]
+      },
+      "oled_new_0_data_out": {
+        "ports": [
+          "oled_new_0/data_out",
+          "spi_0/data_in"
+        ]
+      },
+      "oled_new_0_dled_cs": {
+        "ports": [
+          "oled_new_0/dled_cs",
+          "CS"
+        ]
+      },
+      "oled_new_0_dled_dc": {
+        "ports": [
+          "oled_new_0/dled_dc",
+          "DC"
+        ]
+      },
+      "oled_new_0_dled_pmoden": {
+        "ports": [
+          "oled_new_0/dled_pmoden",
+          "PMODEN"
+        ]
+      },
+      "oled_new_0_dled_res": {
+        "ports": [
+          "oled_new_0/dled_res",
+          "RES"
+        ]
+      },
+      "oled_new_0_dled_vccen": {
+        "ports": [
+          "oled_new_0/dled_vccen",
+          "VCCEN"
+        ]
+      },
+      "oled_new_0_rendering_welcome": {
+        "ports": [
+          "oled_new_0/state9",
+          "LED3"
+        ]
+      },
+      "oled_new_0_start_out": {
+        "ports": [
+          "oled_new_0/start_out",
+          "spi_0/start",
+          "GREEN_0"
+        ]
+      },
+      "oled_new_0_state6": {
+        "ports": [
+          "oled_new_0/state5",
+          "GREEN_1"
+        ]
+      },
+      "oled_new_0_state7": {
+        "ports": [
+          "oled_new_0/state6",
+          "BLUE_1"
+        ]
+      },
+      "oled_new_0_state8": {
+        "ports": [
+          "oled_new_0/state7",
+          "LED2"
+        ]
+      },
+      "oled_new_0_state9": {
+        "ports": [
+          "oled_new_0/state8",
+          "LED5"
+        ]
+      },
+      "spi_0_busy": {
+        "ports": [
+          "spi_0/busy",
+          "oled_new_0/spi_busy"
+        ]
+      },
+      "spi_0_mosi": {
+        "ports": [
+          "spi_0/mosi",
+          "MOSI"
+        ]
+      },
+      "top_0_ow_led2": {
+        "ports": [
+          "top_0/ow_led2",
+          "Color_control_0/rst",
+          "spi_0/reset",
+          "oled_new_0/reset"
+        ]
+      },
+      "top_0_ow_led3": {
+        "ports": [
+          "top_0/ow_led3",
+          "Color_control_0/ctrl"
+        ]
+      }
+    }
+  }
+}
